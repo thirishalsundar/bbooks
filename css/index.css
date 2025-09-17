@@ -1,0 +1,69 @@
+p {
+    margin: 0;
+}
+
+
+.categories-grid {
+
+    display: flex;
+    gap: 20px;
+    width: 40%;
+    margin: 20px 0px;
+}
+
+.page-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cat-item {
+
+    background: #dee4e8;
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+.cat-selected {
+    background: var(--primary);
+}
+
+
+.cat-selected p {
+    color: white;
+}
+
+.books-list {
+    display: flex;
+    gap: 20px;
+    max-width: 40%;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.book-comp {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ebedee;
+    border-radius: 5px;
+    padding: 10px 20px;
+    width: 50vw;
+    cursor: pointer;
+}
+
+.book-medium {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}

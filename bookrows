@@ -1,0 +1,14 @@
+  1 | Kafka on the shore    | fantasy  |       300 |     1196 | Murakami            | aval      |          4 | https://cdn.kobo.com/book-images/25e45601-9089-4a7e-8d47-82ab402bf3e1/353/569/90/False/kafka-on-the-shore-1.jpg
+  2 | After Dark            | fantasy  |       170 |     1000 | Murakami            | aval      |          8 | https://m.media-amazon.com/images/I/81Bf7HOE6gL._AC_UF1000,1000_QL80_.jpg
+  4 | The Great Gatsby      | fiction  |       181 |     2200 | F. Scott Fitzgerald | aval      |          7 | https://m.media-amazon.com/images/I/81QuEGw8VPL._AC_UF1000,1000_QL80_.jpg
+  3 | Crime and Punishment  | fiction  |       210 |     2800 | Fyodor Dostoevsky   | aval      |          5 | https://m.media-amazon.com/images/I/71O2XIytdqL._AC_UF1000,1000_QL80_.jpg
+  5 | To Kill a Mockingbird | fiction  |       150 |     1800 | Harper Lee          | aval      |          8 | https://m.media-amazon.com/images/I/81gepf1eMqL._AC_UF1000,1000_QL80_.jpg
+  6 | The Hobbit            | fantasy  |       121 |     1500 | J.R.R. Tolkien      | aval      |         10 | https://m.media-amazon.com/images/I/51gFkMOpo+L.jpg
+  7 | Pride and Prejudice   | romance  |       160 |     2000 | Jane Austen         | aval      |          9 | https://m.media-amazon.com/images/I/71Q1tPupKjL._AC_UF1000,1000_QL80_.jpg
+ 11 | Naruto                | manga    |        25 |      300 | Masashi Kishimoto   |           |         17 | https://m.media-amazon.com/images/I/917NoDyUC-L._AC_UF1000,1000_QL80_.jpg
+ 18 | Frankenstein          | horror   |       170 |     2100 | Mark Shelly         |           |          7 | https://m.media-amazon.com/images/I/918332CpSUL._AC_UF1000,1000_QL80_.jpg
+(9 rows)
+
+
+
+

@@ -1,0 +1,4 @@
+insert into book(name, category, rent_cost, buy_cost, description, author, unique_name) values('Crime and Punishment', '', 210, 2800, 'Some lorem epsum', 'Fyodor Dostoevsky', 'crimeandpunishment3');
+
+
+

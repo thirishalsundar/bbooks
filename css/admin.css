@@ -1,0 +1,64 @@
+.text-ellipsis {
+    width: 200px;
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+table {
+    border-spacing: 0 10px;
+}
+
+th {
+    padding-bottom: 4px;
+    border-bottom: 2px solid #f2f2f2;
+}
+
+td {
+    text-align: center;
+}
+
+.edit-book-content {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.edit-book-form {
+    display: flex;
+    gap: 20px;
+}
+
+.book-title {
+
+}
+
+table .book-title:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.add-book-content {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 5px;
+    background: white;
+}
+
+.route-button {
+    padding: 10px 20px;
+    border: 1px solid gray;
+}
+
+.route-buttons .route-button:hover {
+    background: gray;
+    color: white;
+}
+
+.selected-route {
+    background: gray;
+    color: white;
+}

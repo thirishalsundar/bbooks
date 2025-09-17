@@ -1,0 +1,5 @@
+#!/bin/bash
+
+rm -rf ./WEB-INF/classes/* &&
+javac -cp "./WEB-INF/lib/*"  -d ./WEB-INF/classes ./java/*/*.java &&
+. /home/vik/myscripts/tmc restart
